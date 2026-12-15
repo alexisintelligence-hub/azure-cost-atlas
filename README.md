@@ -4,7 +4,39 @@
 
 A clean-room public reference edition of a cloud-cost analytics product: turn detailed cost records into a reconciled daily model, preserve the meaning of each cost basis, and make reporting periods explicit when the source is late.
 
-**Start here:** run the offline demo, inspect its SQL and tests, then follow the Power BI build guide. All executable demo values, resource labels and dates are invented. Code and documentation were authored for this public edition. Two separately labeled, owner-authorized redacted historical images provide visual context. No private repository history, corporate exports, unredacted screenshots or configured reports are included.
+**Start here:** run the offline demo, inspect its SQL and tests, then follow the Power BI build guide. All executable demo values, resource labels and dates are invented. Code and documentation were authored for this public edition. Five V11 screenshots and two historical images provide visual context. No private repository history, corporate exports, unredacted screenshots or configured reports are included.
+
+## Power BI walkthrough
+
+Which days drove the monthly change, which services explain it, and how much spend lacks reliable classification? These views show the Power BI product. The offline demo below uses separate synthetic data.
+
+The December 4 model review documented 237 measures across daily costs (175), data quality (50) and cost basis selection (12). This inventory describes the source project. The public demo implements a subset.
+
+![Atlas navigation and analysis paths](assets/atlas-v11/home.png)
+
+### Compare daily costs
+
+The monthly total fell 1.45%, but the daily curves reveal a spike early in the month. Compare the same day across both periods before investigating services.
+
+![Daily comparison of observed and previous costs](assets/atlas-v11/daily.png)
+
+### Explain the monthly change
+
+The waterfall separates increases from decreases by service and connects the previous total to the observed total.
+
+![Service contributions to the monthly cost change](assets/atlas-v11/drivers.png)
+
+### Investigate individual costs
+
+Use the explorer to compare costs by subscription and resource provider, then check the source row count for each result.
+
+![Analytical Explorer with cost changes by resource](assets/atlas-v11/explorer.png)
+
+### Check field quality
+
+Compare missing records with their share of cost. A small number of unclassified rows can account for a large portion of spend.
+
+![Field completeness by record count and cost](assets/atlas-v11/quality.png)
 
 ## Problem and product approach
 

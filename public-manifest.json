@@ -1,6 +1,11 @@
 {
-  "policy": "New public code and synthetic demo data; two explicitly authorized redacted historical visual references",
+  "policy": "New public code and synthetic demo data; two historical references and five approved V11 screenshots",
   "files": [
+    "assets/atlas-v11/quality.png",
+    "assets/atlas-v11/home.png",
+    "assets/atlas-v11/explorer.png",
+    "assets/atlas-v11/drivers.png",
+    "assets/atlas-v11/daily.png",
     ".gitattributes",
     ".github/pull_request_template.md",
     ".github/workflows/validate.yml",
@@ -39,6 +44,11 @@
     "tests/test_atlas.py"
   ],
   "reviewed_images": {
+    "assets/atlas-v11/quality.png": "a153c34d5f95ce601e214495527b0fba09bfef40326e84f3bc4da2f6a97cd00d",
+    "assets/atlas-v11/home.png": "c2d375c095172453f7e3f57fd39ad9b3981a82dc5c4017d0986193465e571216",
+    "assets/atlas-v11/explorer.png": "ab92eb73d6f218eedb83a14817cfb7840f2f637b5277c0e7a2cd3ab12815b0fb",
+    "assets/atlas-v11/drivers.png": "ebfa3db14062d9cae4f608c468f18600f4c1113da6c1c32ed94757c8076bb90b",
+    "assets/atlas-v11/daily.png": "9b6581f82dd958d50d118cec380067ca1a8980f4f9325cc3bb8ca7f5bba3f880",
     "assets/p01-overview-redacted.png": "ce6a2ec35fa524287649b6c81a5d451110330dac656db60a121887baa0d5dc62",
     "assets/p02-concentration-redacted.png": "e7d69c5773e6a2a24aab50607b1edc7776e6b88efd7d5686d39e99e3f47265a5"
   }
